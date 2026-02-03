@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230f172a'/%3E%3Ccircle cx='50' cy='50' r='35' stroke='%232dd4bf' stroke-width='8' fill='none'/%3E%3Ccircle cx='50' cy='50' r='15' fill='%232dd4bf'/%3E%3C/svg%3E">
+    <title>MEGASYST</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <style>body { font-family: 'Inter', sans-serif; }</style>
+</head>
+<body class="bg-gray-50 text-gray-800 flex flex-col min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="bg-slate-900 text-white shadow-lg">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center relative">
+            <a href="index.html" class="text-2xl font-bold text-teal-400">MEGASYST</a>
+            <!-- Mobile Button -->
+            <button id="menu-btn" class="md:hidden text-teal-400 focus:outline-none">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-6">
+                <a href="index.html" class="hover:text-teal-400 transition font-bold">Home</a>
+                <a href="problem.html" class="hover:text-teal-400 transition">Problem & Solution</a>
+                <a href="tech.html" class="hover:text-teal-400 transition">Technology</a>
+                <a href="design.html" class="hover:text-teal-400 transition">Design</a>
+                <a href="strategy.html" class="hover:text-teal-400 transition">Strategy</a>
+                <a href="contact.html" class="hover:text-teal-400 transition">Contact</a>
+            </div>
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden bg-slate-800 absolute top-full right-6 w-48 rounded-lg  shadow-xl z-50">
+                <a href="index.html" class="block py-3 px-6 hover:bg-slate-700 border-b border-slate-700">Home</a>
+                <a href="problem.html" class="block py-3 px-6 hover:bg-slate-700 border-b border-slate-700">Problem & Solution</a>
+                <a href="tech.html" class="block py-3 px-6 hover:bg-slate-700 border-b border-slate-700">Technology</a>
+                <a href="design.html" class="block py-3 px-6 hover:bg-slate-700 border-b border-slate-700">Design</a>
+                <a href="strategy.html" class="block py-3 px-6 hover:bg-slate-700 border-b border-slate-700">Strategy</a>
+                <a href="contact.html" class="block py-3 px-6 hover:bg-slate-700 text-teal-400">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-slate-800 to-slate-700 text-white py-20 text-center">
+        <div class="container mx-auto px-6">
+            <h1 class="text-5xl font-bold mb-4">MEGASYST</h1>
+            <h2 class="text-2xl text-teal-300 mb-8 max-w-3xl mx-auto">Revolutionizing Infrastructure Maintenance: Smart Pipe Inspection System with Precise Localization</h2>
+            <a href="problem.html" class="bg-teal-500 hover:bg-teal-600 text-white font-bold py-3 px-8 rounded-full transition shadow-lg">Discover More</a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-12 flex-grow">
+        <div class="bg-white p-8 rounded-lg shadow-md border-t-4 border-teal-500">
+            <h3 class="text-3xl font-bold text-slate-800 mb-6 border-b pb-4">Executive Summary</h3>
+            <p class="text-lg leading-relaxed text-gray-700 mb-6">
+                <strong>MEGASYST</strong> aims to develop an automated inspection robot designed specifically to navigate within small-diameter pipes (such as central AC ducts and industrial drainage). This system is not just a mobile camera; it is a comprehensive engineering data platform.
+            </p>
+            <div class="grid md:grid-cols-2 gap-6 mt-8">
+                <div class="bg-slate-50 p-6 rounded border border-slate-200">
+                    <h4 class="text-xl font-bold text-teal-600 mb-2">Competitive Advantage</h4>
+                    <p>Integrating Artificial Intelligence (AI) with a Precise Localization system to pinpoint defects with Sub-Centimeter Accuracy.</p>
+                </div>
+                <div class="bg-slate-50 p-6 rounded border border-slate-200">
+                    <h4 class="text-xl font-bold text-teal-600 mb-2">Strategic Goal</h4>
+                    <p>Reducing the massive economic losses caused by random traditional cracking and excavation procedures.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-slate-900 text-slate-400 py-6 text-center mt-auto">
+        <p>&copy; 202 MEGASYST Project. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        document.getElementById('menu-btn').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
